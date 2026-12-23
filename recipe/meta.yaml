@@ -14,7 +14,7 @@ source:
 
 build:
   noarch: generic
-  number: 1007
+  number: 1008
   rpaths:
     - lib/R/lib/
     - lib/
